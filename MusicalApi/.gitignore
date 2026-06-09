@@ -1,0 +1,66 @@
+## Ignore build folders
+/bin/
+/obj/
+
+## Publish and artifacts
+/publish/
+/artifacts/
+
+## Visual Studio and editor folders
+/.vs/
+/.vscode/
+.idea/
+
+## User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Rider
+*.sln.iml
+
+## NuGet
+/packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+## Dotnet tools
+/.tool/
+
+## Logs
+*.log
+
+## Database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+## Runtime / native build outputs
+*.dll
+*.exe
+*.so
+*.dylib
+*.pdb
+*.aot
+runtimes/
+runtime/
+
+## Secrets and local settings
+secrets.json
+secrets.*
+.env
+.env.*
+
+## macOS
+.DS_Store
+
+## JetBrains Rider cache
+/.idea/
+
+## Ignore publish AOT folders (if using PublishAot)
+/native/**
